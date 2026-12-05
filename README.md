@@ -5,17 +5,13 @@
 <br />
 
 <div align="center">
-  <a href="https://9headache.github.io/LyricalWidget/">
-    <img src="./assets/specs.svg" alt="Specifications & Release Pipeline" width="100%" />
-  </a>
+  <img src="./assets/specs.svg" alt="Featured Projects" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://9headache.github.io/LyricalWidget/">
-    <img src="./assets/featured.svg" alt="Highlights" width="100%" />
-  </a>
+  <img src="./assets/featured.svg" alt="Engineering Principles" width="100%" />
 </div>
 
 <br />
@@ -24,10 +20,10 @@
 
 | Area | Stack |
 | :--- | :--- |
-| **Desktop & Core** | `C#` `.NET 10` `WPF` `Win32 / SMTC` |
-| **Scripting & Databases** | `Python` `SQL` `MySQL` `Oracle` |
+| **Desktop & Core** | `C#` `.NET 10` `WPF` `Win32 / SMTC` `Core Audio` |
+| **Scripting & Databases** | `Python` `Java` `SQL` `MySQL` `Oracle` |
 | **Web & Frontend** | `HTML5` `CSS3` `JavaScript` `PHP` |
-| **Currently Shipping** | [LyricalWidget](https://github.com/9headache/LyricalWidget) — `v2.1.1` live, `v2.2` UI polish next |
+| **Live Releases** | [LyricalWidget](https://github.com/9headache/LyricalWidget) (`v2.1.1`) · [EchoJarvis](https://github.com/9headache/EchoJarvis) (`v1.0.0`) |
 
 <br />
 
@@ -36,9 +32,9 @@
     <img src="https://img.shields.io/badge/WEBSITE-9headache.github.io-0D0E12?style=for-the-badge&logo=githubpages&logoColor=F5F5F7" alt="Website" />
   </a>
   <a href="https://github.com/9headache/LyricalWidget/releases/latest">
-    <img src="https://img.shields.io/badge/LATEST_RELEASE-LyricalWidget-0D0E12?style=for-the-badge&logo=windows&logoColor=F5F5F7" alt="Latest Release" />
+    <img src="https://img.shields.io/badge/LYRICALWIDGET-v2.1.1-0D0E12?style=for-the-badge&logo=windows&logoColor=F5F5F7" alt="LyricalWidget Release" />
   </a>
-  <a href="https://github.com/9headache/LyricalWidget/issues">
-    <img src="https://img.shields.io/badge/FEEDBACK_&_BUGS-Issues-0D0E12?style=for-the-badge&logo=github&logoColor=F5F5F7" alt="Issues" />
+  <a href="https://github.com/9headache/EchoJarvis/releases/latest">
+    <img src="https://img.shields.io/badge/ECHOJARVIS-v1.0.0-0D0E12?style=for-the-badge&logo=amazonalexa&logoColor=F5F5F7" alt="EchoJarvis Release" />
   </a>
 </div>

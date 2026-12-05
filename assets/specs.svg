@@ -14,14 +14,12 @@
     </style>
   </defs>
 
-  
   <rect x="1" y="1" width="430" height="194" rx="16" fill="url(#leftPanel)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
-  <text x="24" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">FLAGSHIP PROJECT  ·  LYRICALWIDGET</text>
-  <text x="24" y="64" fill="#F5F5F7" font-size="20" font-weight="700" letter-spacing="-0.4" class="sans">Synced Lyrics &amp; 60 FPS Visualizer</text>
+  <text x="24" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">01 / LYRICALWIDGET  ·  AUDIO OVERLAY</text>
+  <text x="24" y="64" fill="#F5F5F7" font-size="19.5" font-weight="700" letter-spacing="-0.4" class="sans">Synced Lyrics &amp; 60 FPS Visualizer</text>
   <text x="24" y="88" fill="#A1A1AA" font-size="12.5" class="sans">Spotify &amp; SMTC overlay with Transparent and Glassify</text>
   <text x="24" y="106" fill="#A1A1AA" font-size="12.5" class="sans">modes, local LRC caching, and zero-bloat WPF rendering.</text>
 
-  
   <rect x="24" y="128" width="92" height="36" rx="8" fill="#0B0C10" stroke="#FFFFFF" stroke-opacity="0.08" />
   <text x="70" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">RUNTIME</text>
   <text x="70" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">.NET 10 WPF</text>
@@ -35,32 +33,28 @@
   <text x="276" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">0 FPS HIT</text>
 
   <rect x="334" y="128" width="74" height="36" rx="8" fill="#0B0C10" stroke="#FFFFFF" stroke-opacity="0.08" />
-  <text x="371" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">LICENSE</text>
-  <text x="371" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">FREE / NC</text>
+  <text x="371" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">STATUS</text>
+  <text x="371" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">v2.1.1</text>
 
-  
   <rect x="448" y="1" width="431" height="194" rx="16" fill="url(#rightPanel)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
-  <text x="472" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">RELEASE PIPELINE</text>
+  <text x="472" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">02 / ECHOJARVIS  ·  VOICE BRIDGE</text>
+  <text x="472" y="64" fill="#F5F5F7" font-size="19.5" font-weight="700" letter-spacing="-0.4" class="sans">Local Alexa-to-PC Control Bridge</text>
+  <text x="472" y="88" fill="#A1A1AA" font-size="12.5" class="sans">Zero-cloud WeMo/SSDP bridge with Core Audio volume</text>
+  <text x="472" y="106" fill="#A1A1AA" font-size="12.5" class="sans">snapping, scan-code hotkeys, and a custom tray UI.</text>
 
-  
-  <circle cx="480" cy="64" r="4" fill="#F5F5F7" />
-  <text x="496" y="68" fill="#F5F5F7" font-size="12.5" font-weight="600" class="mono">v2.1.1</text>
-  <text x="556" y="68" fill="#A1A1AA" font-size="12.5" class="sans">Chrome waveform branding &amp; showcase site</text>
-  <text x="856" y="68" fill="#71717A" font-size="10" text-anchor="end" class="mono">LIVE</text>
+  <rect x="472" y="128" width="92" height="36" rx="8" fill="#0B0C10" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="518" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">RUNTIME</text>
+  <text x="518" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">PYTHON 3</text>
 
-  <line x1="472" y1="88" x2="856" y2="88" stroke="#FFFFFF" stroke-opacity="0.06" />
+  <rect x="574" y="128" width="92" height="36" rx="8" fill="#0B0C10" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="620" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">MEMORY</text>
+  <text x="620" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">~20 MB</text>
 
-  
-  <circle cx="480" cy="112" r="4" fill="#A1A1AA" />
-  <text x="496" y="116" fill="#E4E4E7" font-size="12.5" font-weight="600" class="mono">v2.2</text>
-  <text x="556" y="116" fill="#A1A1AA" font-size="12.5" class="sans">Dark tray menu, chrome bar &amp; slider fixes</text>
-  <text x="856" y="116" fill="#71717A" font-size="10" text-anchor="end" class="mono">2-3 WKS</text>
+  <rect x="676" y="128" width="96" height="36" rx="8" fill="#0B0C10" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="724" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">NETWORK</text>
+  <text x="724" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">LOCAL ONLY</text>
 
-  <line x1="472" y1="136" x2="856" y2="136" stroke="#FFFFFF" stroke-opacity="0.06" />
-
-  
-  <circle cx="480" cy="160" r="4" stroke="#71717A" stroke-width="1.5" />
-  <text x="496" y="164" fill="#D4D4D8" font-size="12.5" font-weight="600" class="mono">v3.0</text>
-  <text x="556" y="164" fill="#A1A1AA" font-size="12.5" class="sans">3D lyric depth &amp; screen-border ambient glow</text>
-  <text x="856" y="164" fill="#71717A" font-size="10" text-anchor="end" class="mono">NEXT</text>
+  <rect x="782" y="128" width="74" height="36" rx="8" fill="#0B0C10" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="819" y="143" fill="#71717A" font-size="9" letter-spacing="1" text-anchor="middle" class="mono">STATUS</text>
+  <text x="819" y="157" fill="#E4E4E7" font-size="11" font-weight="600" text-anchor="middle" class="mono">v1.0.0</text>
 </svg>

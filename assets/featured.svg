@@ -10,24 +10,21 @@
     </style>
   </defs>
 
-  
   <rect x="1" y="1" width="282" height="146" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
-  <text x="22" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">01 / PERFORMANCE</text>
+  <text x="22" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">01 / PHILOSOPHY</text>
   <text x="22" y="64" fill="#F5F5F7" font-size="17" font-weight="600" class="sans">Zero-Bloat Native</text>
-  <text x="22" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Lightweight desktop utilities built</text>
-  <text x="22" y="110" fill="#A1A1AA" font-size="12.5" class="sans">to stay quiet behind games &amp; apps.</text>
+  <text x="22" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Lightweight utilities built to stay</text>
+  <text x="22" y="110" fill="#A1A1AA" font-size="12.5" class="sans">invisible behind games &amp; workflows.</text>
 
-  
   <rect x="299" y="1" width="282" height="146" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
-  <text x="320" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">02 / AESTHETIC</text>
-  <text x="320" y="64" fill="#F5F5F7" font-size="17" font-weight="600" class="sans">Dark-Studio Craft</text>
+  <text x="320" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">02 / CRAFT</text>
+  <text x="320" y="64" fill="#F5F5F7" font-size="17" font-weight="600" class="sans">Dark-Studio Aesthetic</text>
   <text x="320" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Brushed chrome, obsidian glass,</text>
   <text x="320" y="110" fill="#A1A1AA" font-size="12.5" class="sans">and tactile motion over clutter.</text>
 
-  
   <rect x="597" y="1" width="282" height="146" rx="14" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
-  <text x="618" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">03 / ROADMAP</text>
-  <text x="618" y="64" fill="#F5F5F7" font-size="17" font-weight="600" class="sans">Shipping in Public</text>
-  <text x="618" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Polishing UI in v2.2 before 3D &amp;</text>
-  <text x="618" y="110" fill="#A1A1AA" font-size="12.5" class="sans">ambient border glow in v3.0.</text>
+  <text x="618" y="34" fill="#71717A" font-size="10" letter-spacing="1.8" class="mono">03 / ENGINEERING</text>
+  <text x="618" y="64" fill="#F5F5F7" font-size="17" font-weight="600" class="sans">Systems to Full-Stack</text>
+  <text x="618" y="90" fill="#A1A1AA" font-size="12.5" class="sans">Low-level Win32 &amp; Core Audio hooks</text>
+  <text x="618" y="110" fill="#A1A1AA" font-size="12.5" class="sans">alongside Java, SQL &amp; web builds.</text>
 </svg>
